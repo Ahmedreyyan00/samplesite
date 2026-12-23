@@ -22,6 +22,7 @@ export default function Home() {
         <input style={input} name="name" placeholder="Name" required />
         <input style={input} name="email" type="email" placeholder="Email" required />
         <textarea style={input} name="message" rows={4} placeholder="Message" required />
+        <div className="uvz-verify" data-action="contact_form" data-theme="light"></div>
         <button style={{ padding: '11px 18px', border: 0, borderRadius: 8, background: '#4f46e5', color: '#fff', cursor: 'pointer' }}>Send</button>
       </form>
       {result && <pre style={{ marginTop: 14, padding: 12, background: '#eef0f6', borderRadius: 8 }}>{result}</pre>}
